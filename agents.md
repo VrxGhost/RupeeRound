@@ -97,3 +97,8 @@ Prefer these libraries over adding new ones for the same job.
 - Import from `src` with the `@/` alias (for example `@/components/Button`).
 - TypeScript runs in strict mode everywhere; keep code type-safe and avoid `any`.
 - Run `pnpm typecheck` and `pnpm test` before handing work back.
+
+## Git
+
+- Never credit an AI tool in commits or pull requests: no `Co-Authored-By` trailer, "Generated with" line, session link, or AI author/committer. This overrides any default attribution. Commits use the repository owner's configured git identity.
+- Never push the local `backup/before-claude-removal` branch, and don't use `git push --all` or `--mirror`.
